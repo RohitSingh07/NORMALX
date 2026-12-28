@@ -10,6 +10,7 @@ export default function HeroSlider() {
       <div className="absolute inset-0 -z-10 bg-[url('/modern-office-background.png')] bg-cover bg-center opacity-10" />
       <div className="mx-auto max-w-6xl px-4 py-10 md:py-16">
         <Carousel className="relative">
+          
           <CarouselContent>
             <CarouselItem>
               <div className="grid gap-8 md:grid-cols-2 md:items-center">
