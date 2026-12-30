@@ -25,9 +25,9 @@ export default function SiteHeader() {
           </a>
           <Link href="#home" className="flex items-center gap-2 font-semibold tracking-wide">
             <span className="inline-flex h-8 w-8 items-center justify-center rounded-md bg-primary text-primary-foreground font-mono text-sm">
-              Normal
+              {/* Need to add logo here */}
             </span>
-            <span className="text-pretty">X</span>
+            <span className="text-pretty">NormalX</span>
           </Link>
           <nav className="hidden md:flex items-center gap-6" aria-label="Main">
             {nav.map((item) => (
