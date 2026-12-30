@@ -69,7 +69,7 @@ export default function SiteFooter() {
           </div>
         </div>
         <div className="mt-10 border-t pt-6 text-center text-xs text-muted-foreground">
-          Copyright 2025 - PNR Technology. All rights reserved.
+           &copy; {new Date().getFullYear()} NormalX Technology. All rights reserved.
         </div>
       </div>
     </footer>
