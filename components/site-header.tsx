@@ -26,7 +26,7 @@ export default function SiteHeader() {
      
           <Link href="#home" className="flex items-center">
   <img
-    src="/logo.png"
+    src="/NormalX-FinalLogo-transparent.png"
     alt="NormalX"
     className="h-9 w-auto object-contain"
   />
