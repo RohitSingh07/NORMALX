@@ -23,13 +23,14 @@ export default function SiteHeader() {
           >
             Skip to main content
           </a>
-          <Link href="#home" className="flex items-center gap-2 font-semibold tracking-wide">
-            <span className="inline-flex h-8 w-8 items-center justify-center rounded-md bg-primary text-primary-foreground font-mono text-sm">
-              {/* Need to add logo here */}
-            </span>
-          
-            <span className="text-pretty">NormalX</span>
-          </Link>
+     
+          <Link href="#home" className="flex items-center">
+  <img
+    src="/logo.png"
+    alt="NormalX"
+    className="h-9 w-auto object-contain"
+  />
+</Link>
           <nav className="hidden md:flex items-center gap-6" aria-label="Main">
             {nav.map((item) => (
               <Link
